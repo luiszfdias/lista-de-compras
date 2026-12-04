@@ -32,7 +32,7 @@ Este projeto foi desenvolvido como parte do curso **Fullstack da Rocketseat**. T
 ### Clonar o projeto
 
 ```bash
-git clone https://github.com/SEU_USUARIO/Lista-de-compras.git
+git clone https://github.com/luiszfdias/Lista-de-compras.git
 cd Lista-de-compras
 ```
 
@@ -73,7 +73,7 @@ O projeto foi desenvolvido com abordagem **Mobile First**, garantindo:
 
 ## 🔗 Links Úteis
 
-- [Ver o repositório](https://github.com/SEU_USUARIO/lista-de-compras) - Clone do projeto
+- [Ver o repositório](https://github.com/luiszfdias/lista-de-compras) - Clone do projeto
 - [Rocketseat](https://www.rocketseat.com.br/) - Instituição educacional
 
 ## 📝 Nota
